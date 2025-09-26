@@ -1,0 +1,5 @@
+print("karell ganteng beut")
+print("karell ganteng beut")
+print("karell ganteng beut")
+print("karell ganteng beut")
+print("karell ganteng beut")
